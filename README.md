@@ -133,4 +133,6 @@ pod install
 
 ```
 npx react-native run-android
+証明書追加後、iOSシミュレータ起動後以下のコマンドを使用可能
+npx react-native run-ios
 ```
